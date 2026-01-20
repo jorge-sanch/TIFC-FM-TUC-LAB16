@@ -1,0 +1,19 @@
+#izquierda{
+    background-color: green;
+}
+#medio{
+    background-color: red;
+}
+#derecha{
+    background-color: blue;
+}
+.izquierda{
+    color: red;
+    text-align: left;
+}
+.centro{
+    text-align: center;
+}
+.derecha{
+ text-align: right;
+}
